@@ -19,6 +19,7 @@ type Opening = {
 export const careersCopy = {
   en: {
     title: "Careers",
+    heading: "Work with us",
     lead: "Explore open roles at Softro Code Labs.",
     empty: "There are no open roles right now.",
     responsibilities: "Key responsibilities",
@@ -29,6 +30,7 @@ export const careersCopy = {
   },
   si: {
     title: "රැකියා",
+    heading: "අප සමඟ වැඩ කරන්න",
     lead: "Softro Code Labs හි රැකියා අවස්ථා බලන්න.",
     empty: "දැනට රැකියා පුරප්පාඩු නොමැත.",
     responsibilities: "ප්‍රධාන වගකීම්",

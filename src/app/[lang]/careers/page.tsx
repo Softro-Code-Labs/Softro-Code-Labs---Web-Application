@@ -21,7 +21,7 @@ export default async function CareersPage({ params }: LangParams) {
   return (
     <Page>
       <JsonLd data={breadcrumbJsonLd(lang, [{ name: text.title, path: "/careers" }])} />
-      <PageHero title={text.title} lead={text.lead} />
+      <PageHero eyebrow={text.title} title={text.heading} lead={text.lead} />
       <section className="section pt-0!">
         <div className="wrap grid gap-8">
           {openings.length === 0 && <p className="lead text-muted">{text.empty}</p>}
