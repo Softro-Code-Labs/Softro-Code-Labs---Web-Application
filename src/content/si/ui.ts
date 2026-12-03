@@ -21,6 +21,7 @@ export const si: UI = {
     services: "සේවා",
     lab: "ලැබ්",
     about: "අප ගැන",
+    careers: "රැකියා",
     contact: "සම්බන්ධ වන්න",
     start: "ඔබේ ව්‍යාපෘතිය අරඹන්න",
     menu: "මෙනුව",

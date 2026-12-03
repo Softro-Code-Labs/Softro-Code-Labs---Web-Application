@@ -20,6 +20,7 @@ export function navItems(lang: Lang, t: Chrome) {
     { href: localize(lang, "/work"), label: t.work },
     { href: localize(lang, "/lab"), label: t.lab },
     { href: localize(lang, "/about"), label: t.about },
+    { href: localize(lang, "/careers"), label: t.careers },
   ];
 }
 

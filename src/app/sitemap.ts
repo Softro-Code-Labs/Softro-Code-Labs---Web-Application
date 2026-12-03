@@ -16,7 +16,7 @@ const images: Record<string, string[]> = {
  * and the screenshots it shows.
  */
 export default function sitemap(): MetadataRoute.Sitemap {
-  const paths = ["/", "/work", ...projects.map((p) => `/work/${p.slug}`), "/services", "/lab", ...labApps.map((app) => `/lab/${app.slug}`), "/about", "/contact", "/privacy", "/terms"];
+  const paths = ["/", "/work", ...projects.map((p) => `/work/${p.slug}`), "/services", "/lab", ...labApps.map((app) => `/lab/${app.slug}`), "/about", "/careers", "/contact", "/privacy", "/terms"];
   return langs.flatMap((lang) =>
     paths.map((path) => ({
       url: absoluteUrl(localize(lang, path)),

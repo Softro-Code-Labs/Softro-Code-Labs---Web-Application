@@ -16,6 +16,7 @@ export function Footer({ lang, t, address }: { lang: Lang; t: Chrome; address: s
     { href: localize(lang, "/work"), label: t.work },
     { href: localize(lang, "/lab"), label: t.lab },
     { href: localize(lang, "/about"), label: t.about },
+    { href: localize(lang, "/careers"), label: t.careers },
     { href: localize(lang, "/contact"), label: t.contact },
   ];
   return (
