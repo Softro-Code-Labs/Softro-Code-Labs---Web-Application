@@ -7,8 +7,9 @@ export const site = {
   legalName: "Softro Code Labs (Pvt) Ltd",
   url: "https://softrocodelabs.com",
   email: "hello@softrocodelabs.com",
-  phoneDisplay: "077 278 0771",
-  phoneIntl: "+94772780771",
+  careersEmail: "hr@softrocodelabs.com",
+  phoneDisplay: "+94 72 500 5950",
+  phoneIntl: "+94725005950",
   /** The address as search engines read it. The address shown on the pages is in ui.ts and si/ui.ts. */
   address: { street: "No. 30, Robert De Zoysa Mawatha, Walagedara", town: "Balapitiya", country: "LK" },
   /**
@@ -24,4 +25,4 @@ const whatsappGreeting: Record<Lang, string> = {
 };
 
 /** WhatsApp chat link with a greeting already typed in the visitor's language. */
-export const whatsapp = (lang: Lang) => `https://wa.me/94772780771?text=${encodeURIComponent(whatsappGreeting[lang])}`;
+export const whatsapp = (lang: Lang) => `https://wa.me/${site.phoneIntl.slice(1)}?text=${encodeURIComponent(whatsappGreeting[lang])}`;
