@@ -50,7 +50,7 @@ export const openings: Opening[] = [
       en: {
         title: "IT Sales Executive",
         location: "Sri Lanka · Field sales",
-        commission: "16% commission on eligible project sales",
+        commission: "commission on eligible project sales",
         summary: "Join our sales team and help businesses across Sri Lanka find the right digital solutions. We’re looking for motivated people who enjoy meeting clients, building relationships, and working toward sales targets.",
         responsibilities: [
           "Identify potential clients and new business opportunities.",
@@ -77,7 +77,7 @@ export const openings: Opening[] = [
       si: {
         title: "තොරතුරු තාක්ෂණ අලෙවි විධායක",
         location: "ශ්‍රී ලංකාව · ක්ෂේත්‍ර අලෙවිය",
-        commission: "සුදුසු ව්‍යාපෘති අලෙවි සඳහා 16%ක කොමිස් මුදලක්",
+        commission: "සුදුසු ව්‍යාපෘති අලෙවි සඳහා කොමිස් මුදලක්",
         summary: "අපගේ අලෙවි කණ්ඩායමට එක් වී ශ්‍රී ලංකාව පුරා ව්‍යාපාරවලට ගැළපෙන ඩිජිටල් විසඳුම් සොයා ගැනීමට උදව් කරන්න. ගනුදෙනුකරුවන් හමුවීමට, ව්‍යාපාරික සබඳතා ගොඩනැගීමට සහ අලෙවි ඉලක්ක කරා වැඩ කිරීමට කැමති අය අපි සොයන්නෙමු.",
         responsibilities: [
           "අනාගත ගනුදෙනුකරුවන් සහ නව ව්‍යාපාරික අවස්ථා හඳුනා ගැනීම.",
