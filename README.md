@@ -156,7 +156,15 @@ The design is built to stay quick on ordinary phones. When you add to it:
 - **Ink panels:** add the `ink` class to a panel to keep it dark in the light theme too, as the footer and the Lab panel do.
 - **Themes:** dark is the default. The site follows the device's light or dark setting until the visitor picks one with the header button, then remembers it.
 - **Spam:** the form has a hidden field that only bots fill in, and accepts at most 5 enquiries in 10 minutes from one address. That limit is kept in server memory, so it is a light guard, not a firewall.
-- **No database, no admin panel, no analytics, no tracking cookies.** Every change goes through the content files and a redeploy.
+- Marketing content lives in the repository. Employee cards use the ERP for approved contact details and aggregate engagement counts. No visitor accounts or tracking cookies are required.
+
+## Digital business cards
+
+The ERP manages employees. The website serves /card/[slug] outside the marketing layout. Configure CARD_ERP_ORIGIN with the ERP HTTPS origin and match CARD_READ_KEY and CARD_EVENT_KEY to the ERP server secrets. Keep all three server-only. Existing CRM lead credentials are unrelated. With no read configuration, cards return 404. A service failure shows a retry screen and blocks contact downloads.
+
+Run `node --experimental-strip-types --test tests/cards.test.mjs` with Node 22.18+ and build both projects before using the ERP preview or integration test. Bind the local Next.js server to localhost for marketing-route checks. In this Windows environment binding directly to 127.0.0.1 can cause Next.js to treat the existing English rewrite as external.
+
+Use the plain card URL when sharing. Encode ?source=print for paper, ?source=nfc for NFC and ?source=smart-qr for premium QR. Do not print until the deployed URL and contact import have been tested on actual devices. Cards have noindex metadata and are excluded from the sitemap. Disable a card in the ERP to withdraw future access. Previously downloaded contacts and external link previews cannot be recalled.
 - **Security headers** for every page are set in `next.config.mjs`.
 - **`AGENTS.md`** is written by `next dev` for coding assistants. Keep it committed, or it reappears as a change.
 - **Not included yet:** a Content-Security-Policy, and a way to edit content without touching code.
