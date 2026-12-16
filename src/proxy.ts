@@ -9,6 +9,9 @@ import { NextResponse, type NextRequest } from "next/server";
 export function proxy(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
+  // Cards have their own root layout, outside the marketing language tree.
+  if (pathname === "/card" || pathname.startsWith("/card/")) return NextResponse.next();
+
   if (pathname === "/si" || pathname.startsWith("/si/")) return NextResponse.next();
 
   // Generated share pictures (opengraph-image files) are linked at their /en address, so they're served there as they are.

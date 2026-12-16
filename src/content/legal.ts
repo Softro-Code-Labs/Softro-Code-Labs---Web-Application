@@ -19,6 +19,8 @@ export const legal: Legal = {
       ["p", "We use your details only to reply to your enquiry and discuss your project. We do not sell your details or add you to a mailing list."],
       ["h", "Who handles it"],
       ["p", "Enquiries pass through our email delivery service and our hosting provider, who process them on our behalf."],
+      ["h", "Digital business cards"],
+      ["p", "We count card views and button clicks by day, card and link source. These totals help us measure engagement. We do not store visitor identifiers in card analytics. Clicks do not confirm calls or saved contacts."],
       ["h", "Cookies"],
       ["p", "This site does not use advertising or tracking cookies."],
       ["h", "Your choices"],

@@ -77,7 +77,7 @@ flowchart LR
 ```
 
 - **Website (Next.js on Vercel):** all 22 pages (11 in each language) are built ahead of time, so they load straight away. The only live server code is the enquiry form.
-- **Content files (`src/content/`):** every word, project, screenshot caption and service lives here, separate from the design. There is no database and no admin panel. A change is a file edit and a redeploy.
+- **Content files (`src/content/`)** contain marketing content. Changes require a deployment. Digital cards use a separate ERP for employee edits and publication, with no local website database.
 - **Email (Resend):** delivers enquiries to the team inbox.
 
 ### Two languages, one site
@@ -92,7 +92,7 @@ flowchart LR
 - **Fast on ordinary phones.** Pages are pre-built. Screenshots are served as AVIF or WebP at the right size for each screen. Sections lower down the page aren't drawn until they're near. Animations move only position and fade, and switch off when a phone asks for less motion.
 - **Every number is true.** The home page figures are real counts, never rounded up. The capability list says what we *can* build, while finished work lives in case studies, so visitors can always tell the two apart.
 - **Real words only.** The client quotes section stays hidden until a client has actually said or approved the words.
-- **Private by design.** No tracking or advertising cookies, no analytics, no accounts. Enquiry details are used only to reply.
+- **Privacy.** Public visitors need no account. The website uses no advertising or tracking cookies. The ERP counts digital card views and clicks by day, card and source. Enquiry details are used only to reply.
 - **Safe defaults.** Every response carries security headers: no framing by other sites, HTTPS only, and no camera, microphone or location access.
 
 ### Built for search
