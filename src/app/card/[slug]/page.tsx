@@ -68,7 +68,7 @@ export default async function Page({
   </section>
   {(details || links.length > 0) && <section className="dc-info">
   {details && <div className="dc-list"><h2>Contact details</h2>
-   {c.phone && <a data-event="phone" href={'tel:' + c.phone}><Phone /><span><small>Phone</small>{c.phone === site.phoneIntl ? site.phoneDisplay : c.phone}</span></a>}
+   {c.phone && <a data-event="phone" href={'tel:' + c.phone}><Phone /><span><small>Phone</small>{c.phone.replace(/^\+94(\d{2})(\d{3})(\d{4})$/, '+94 $1 $2 $3')}</span></a>}
    {c.email && <a data-event="email" href={'mailto:' + c.email}><Mail /><span><small>Email</small>{c.email}</span></a>}
    {has('website') && <a data-event="website" href={website}><Globe /><span><small>Website</small>{new URL(website).hostname}</span><ArrowUpRight /></a>}
    {has('map') && <a data-event="map" href={'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(address)}><Pin /><span><small>Office</small>{address}</span><ArrowUpRight /></a>}
