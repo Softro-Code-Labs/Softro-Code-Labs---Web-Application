@@ -28,6 +28,9 @@ export function publicCard(data: Record<string, unknown>) {
   return {
     name,
     designation,
+    companyName: line('companyName', 160),
+    office: enabled.includes('map') ? line('office', 160) : '',
+    website: url('website'),
     bio: line('bio', 240),
     enabled,
     photo: /^data:image\/webp;base64,[A-Za-z0-9+/]+=*$/.test(photo) ? photo : undefined,
@@ -70,5 +73,5 @@ export function contact(c: Card, site: {
   } = site.address;
   const parts = c.name.trim().split(/\s+/);
   const family = parts.length > 1 ? parts.splice(parts.at(-2)?.toLowerCase() === 'de' ? -2 : -1).join(' ') : '';
-  return ['BEGIN:VCARD', 'VERSION:3.0', 'FN:' + escape(c.name), 'N:' + escape(family) + ';' + escape(parts.join(' ')) + ';;;', 'ORG:' + escape(site.name), 'TITLE:' + escape(c.designation), c.phone && 'TEL;TYPE=WORK,VOICE:' + c.phone, c.email && 'EMAIL;TYPE=INTERNET,WORK:' + escape(c.email), c.enabled.includes('website') && 'URL:' + site.url, c.enabled.includes('map') && 'ADR;TYPE=WORK:;;' + escape(street) + ';' + escape(town) + ';;;' + escape(country === 'LK' ? 'Sri Lanka' : country), 'END:VCARD'].filter((x): x is string => !!x).map(fold).join('\r\n') + '\r\n';
+  return ['BEGIN:VCARD', 'VERSION:3.0', 'FN:' + escape(c.name), 'N:' + escape(family) + ';' + escape(parts.join(' ')) + ';;;', 'ORG:' + escape(c.companyName || site.name), 'TITLE:' + escape(c.designation), c.phone && 'TEL;TYPE=WORK,VOICE:' + c.phone, c.email && 'EMAIL;TYPE=INTERNET,WORK:' + escape(c.email), c.enabled.includes('website') && 'URL:' + (c.website || site.url), c.enabled.includes('map') && 'ADR;TYPE=WORK:;;' + (c.office ? escape(c.office) + ';;;;' : escape(street) + ';' + escape(town) + ';;;' + escape(country === 'LK' ? 'Sri Lanka' : country)), 'END:VCARD'].filter((x): x is string => !!x).map(fold).join('\r\n') + '\r\n';
 }
