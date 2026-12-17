@@ -1,5 +1,5 @@
 export const validSlug = (s: string) => s.length >= 2 && s.length <= 48 && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(s);
-export const events = ['view', 'save', 'phone', 'whatsapp', 'email', 'linkedin', 'instagram', 'facebook', 'website', 'map', 'share', 'work', 'services', 'quote', 'brochure', 'meeting'];
+export const events = ['view', 'save', 'phone', 'whatsapp', 'email', 'linkedin', 'instagram', 'facebook', 'website', 'map', 'share', 'work', 'services', 'quote', 'meeting'];
 export function sourceOf(value: string | null) {
   return value === null ? 'direct' : ['print', 'smart-qr', 'nfc'].includes(value) ? value : 'unknown';
 }
@@ -38,7 +38,6 @@ export function publicCard(data: Record<string, unknown>) {
     facebook: url('facebook', 'facebook.com'),
     instagram: url('instagram', 'instagram.com'),
     meeting: url('meeting'),
-    brochure: url('brochure', 'softrocodelabs.com')
   };
 }
 export type Card = ReturnType<typeof publicCard>;

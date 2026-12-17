@@ -45,7 +45,7 @@ export default async function Page({
   if (!c) notFound();
   const has = (key: string) => c.enabled.includes(key);
   const address = site.address.street + ', ' + site.address.town + ', Sri Lanka';
-  const links = [['linkedin', 'Connect on LinkedIn', c.linkedin], ['instagram', 'Instagram', c.instagram], ['facebook', 'Facebook', c.facebook], ['meeting', 'Schedule a meeting', c.meeting], ['brochure', 'Download company profile', c.brochure], ['services', 'Our services', '/services'], ['work', 'View our work', '/work'], ['quote', 'Request a quotation', '/contact']].filter(([key,, href]) => key && has(key) && href);
+  const links = [['linkedin', 'Connect on LinkedIn', c.linkedin], ['instagram', 'Instagram', c.instagram], ['facebook', 'Facebook', c.facebook], ['meeting', 'Schedule a meeting', c.meeting], ['services', 'Our services', '/services'], ['work', 'View our work', '/work'], ['quote', 'Request a quotation', '/contact']].filter(([key,, href]) => key && has(key) && href);
   const initials = c.name.split(/\s+/).filter(Boolean).slice(0, 2).map(part => part[0]).join('');
   return <article>
   <header><a href={has('website') ? '/' : undefined} data-event={has('website') ? 'website' : undefined} aria-label={site.name}><Mark height={34} /><span>Softro<small>Code Labs</small></span></a>
