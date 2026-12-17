@@ -30,3 +30,11 @@ test('vCard folds UTF-8 at octet boundaries',()=>{
  assert.ok(v.split('\r\n').every(line=>Buffer.byteLength(line)<=75))
  assert.ok(v.replace(/\r\n /g,'').includes('FN:'+name))
 })
+
+test('company details follow card permissions and override static defaults',()=>{
+ const data={...input,companyName:'Pilot',office:'30, Main',website:'https://pilot.example.org'}
+ const v=contact(publicCard({...data,enabled:['website','map']}),company)
+ assert.ok(v.includes('ORG:Pilot') && v.includes('URL:https://pilot.example.org/') && v.includes('ADR;TYPE=WORK:;;30\\, Main;;;;'))
+ assert.doesNotMatch(contact(publicCard({...data,enabled:[]}),company),/ADR;|URL:/)
+ assert.equal(publicCard({...data,enabled:['website'],website:'javascript:alert(1)'}).website,undefined)
+})

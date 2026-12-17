@@ -28,7 +28,7 @@
   display:flex;align-items:center;gap:10px;
 }
 .dc header {justify-content:space-between;position:relative}
-.dc .dc-brand {font-size:22px;font-weight:650;line-height:1;letter-spacing:-.045em;color:#fff}
+.dc .dc-brand {min-width:0;overflow-wrap:anywhere;font-size:22px;font-weight:650;line-height:1;letter-spacing:-.045em;color:#fff}
 .dc-brand small {display:block;font-size:12px;letter-spacing:.02em;margin-top:4px;font-weight:500}
 .dc button {cursor:pointer}
 .dc header button {min-height:44px;padding:0 16px;border:1px solid #ffffff42;border-radius:24px;font-size:14px;background:#ffffff08}
