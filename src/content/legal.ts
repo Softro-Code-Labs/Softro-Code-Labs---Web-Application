@@ -12,7 +12,7 @@ export const legal: Legal = {
     description:
       "What {name} collects when you send an enquiry, how we use it, and how to see or delete your details. No advertising or tracking cookies.",
     blocks: [
-      ["p", "This policy explains what {name} collects through this website and how we use it."],
+      ["p", "This policy explains what {name} collects through this website, how we use it, and how our Softro POS app handles data."],
       ["h", "What we collect"],
       ["p", "When you send an enquiry, we receive your name, your email address or WhatsApp number, and what you tell us about your project. Our hosting provider also keeps standard technical logs, such as IP addresses, to run and protect the site."],
       ["h", "How we use it"],
@@ -21,6 +21,13 @@ export const legal: Legal = {
       ["p", "Enquiries pass through our email delivery service and our hosting provider, who process them on our behalf."],
       ["h", "Digital business cards"],
       ["p", "We count card views and button clicks by day, card and link source. These totals help us measure engagement. We do not store visitor identifiers in card analytics. Clicks do not confirm calls or saved contacts."],
+      ["h", "Softro POS"],
+      ["p", "Softro POS is our app for shop tills. A shop's sales, products, customers and staff details stay on the shop's own computer. {name} does not receive them."],
+      ["h", "Softro POS and Google Drive"],
+      ["p", "The shop owner can choose to sign in with Google. Softro POS then saves backups and a small sales summary in the owner's own Google Drive. Backups hold all of the shop's data. The app can only see and change files that it made itself, never the owner's other files."],
+      ["p", "The app reads the account's email address to show which account is used. The sign-in is kept encrypted on the shop's computer. The email address, the sign-in and the files go only between that computer and Google. We do not receive them, sell them, share them, or use them for advertising or to train AI."],
+      ["p", "The use of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements."],
+      ["p", "To stop, choose Sign out in the app under Settings, Backup, or remove Softro POS at myaccount.google.com/connections. The files stay in the owner's Google Drive until the owner deletes them there."],
       ["h", "Cookies"],
       ["p", "This site does not use advertising or tracking cookies."],
       ["h", "Your choices"],
