@@ -341,7 +341,7 @@ export const si: UI = {
     processHeading: "අප ඔබ සමඟ වැඩ කරන ආකාරය",
   },
 
-  legal: { updated: "අවසන් වරට යාවත්කාලීන කළේ {date}", date: "2026 නොවැම්බර් 4" },
+  legal: { updated: "අවසන් වරට යාවත්කාලීන කළේ {date}", date: "2026 දෙසැම්බර් 23" },
 
   notFound: {
     heading: "අපට එම පිටුව සොයාගත නොහැකි වුණා.",
