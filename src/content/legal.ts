@@ -24,6 +24,8 @@ export const legal: Legal = {
       ["h", "Softro POS"],
       ["p", "Softro POS is our app for shop tills. A shop's sales, products, customers and staff details stay on the shop's own computer, and on a pen drive if the owner chooses to keep copies there. {name} does not receive them."],
       ["p", "When a shop asks us for help or a license, the app prepares a message with the shop's name, the app version and, for a license, a code for the computer. A problem report describes the computer and what went wrong, without sales, customers or staff details. We receive these only when the shop sends them."],
+      ["p", "From version 1.2.0, the app also contacts our server by itself from time to time, to get its license and the bill for it. It sends only the code for the computer and the app version. Our server notes when that was. It also keeps the internet address for a short time, to stop misuse. Nothing about sales, products, customers or staff is sent."],
+      ["p", "When a shop pays for the app on our payment page, we receive what is entered there, such as the amount, the date, a reference, an email address and the bank slip. We use this to check the payment, send the receipt and make the license, and we keep it with our payment records. If the page offers online payment, PayHere takes the payment. We never receive the full card number."],
       ["h", "Softro POS and Google Drive"],
       ["p", "The shop owner can choose to sign in with Google. Softro POS then saves backups and a small summary in the owner's own Google Drive. Backups hold all of the shop's data. The app can only see and change files that it made itself, never the owner's other files."],
       ["p", "The summary holds:"],
