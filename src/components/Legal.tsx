@@ -16,7 +16,19 @@ export function Legal({ doc, lang }: { doc: LegalDoc; lang: Lang }) {
             <h1 className="display-1">{doc.title}</h1>
             <p className="mt-4 text-sm text-subtle">{fill(ui.legal.updated, { date: ui.legal.date })}</p>
             <article className="card prose-doc mt-10 p-6 min-[640px]:p-10 [&>*:first-child]:mt-0">
-              {doc.blocks.map(([kind, text]) => (kind === "h" ? <h2 key={text}>{text}</h2> : <p key={text}>{fill(text, values)}</p>))}
+              {doc.blocks.map(([kind, text]) =>
+                kind === "l" ? (
+                  <ul key={text[0]}>
+                    {text.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                ) : kind === "h" ? (
+                  <h2 key={text}>{text}</h2>
+                ) : (
+                  <p key={text}>{fill(text, values)}</p>
+                ),
+              )}
             </article>
           </div>
         </div>
