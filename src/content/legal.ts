@@ -1,9 +1,9 @@
 /**
  * The privacy policy and terms, in English. The Sinhala versions are in si/legal.ts.
- * Each block is a heading ("h") or a paragraph ("p"). {name} and {email} are filled in by the page.
+ * Each block is a heading ("h"), a paragraph ("p") or a list ("l"). {name} and {email} are filled in by the page.
  * The description is what search results show for the page.
  */
-export type LegalDoc = { title: string; description: string; blocks: ["h" | "p", string][] };
+export type LegalDoc = { title: string; description: string; blocks: (["h" | "p", string] | ["l", string[]])[] };
 export type Legal = { privacy: LegalDoc; terms: LegalDoc };
 
 export const legal: Legal = {
@@ -22,14 +22,29 @@ export const legal: Legal = {
       ["h", "Digital business cards"],
       ["p", "We count card views and button clicks by day, card and link source. These totals help us measure engagement. We do not store visitor identifiers in card analytics. Clicks do not confirm calls or saved contacts."],
       ["h", "Softro POS"],
-      ["p", "Softro POS is our app for shop tills. A shop's sales, products, customers and staff details stay on the shop's own computer. {name} does not receive them."],
+      ["p", "Softro POS is our app for shop tills. A shop's sales, products, customers and staff details stay on the shop's own computer, and on a pen drive if the owner chooses to keep copies there. {name} does not receive them."],
+      ["p", "When a shop asks us for help or a license, the app prepares a message with the shop's name, the app version and, for a license, a code for the computer. A problem report describes the computer and what went wrong, without sales, customers or staff details. We receive these only when the shop sends them."],
       ["h", "Softro POS and Google Drive"],
-      ["p", "The shop owner can choose to sign in with Google. Softro POS then saves backups and a small summary in the owner's own Google Drive. Backups hold all of the shop's data. The summary holds sales, profit, low stock, cash shifts with the names of staff, and the names and balances of customers who owe money. The app can only see and change files that it made itself, never the owner's other files."],
+      ["p", "The shop owner can choose to sign in with Google. Softro POS then saves backups and a small summary in the owner's own Google Drive. Backups hold all of the shop's data. The app can only see and change files that it made itself, never the owner's other files."],
+      ["p", "The summary holds:"],
+      [
+        "l",
+        [
+          "sales, profit, discounts and expenses",
+          "stock that is low or going out of date, and what to order",
+          "forecasts of sales and payments",
+          "the names of staff, with their sales, returns, cancelled bills, discounts and cash differences",
+          "the names of customers who owe money, and how much",
+          "the names of suppliers, and how much the shop owes them",
+          "the state of the backups and the license",
+        ],
+      ],
+      ["p", "It holds no phone numbers, passwords or PINs. The forecasts and advice are worked out on the shop's own computer, without any AI service."],
       ["p", "The app reads the account's email address to show which account is used. The sign-in is kept encrypted on the shop's computer. The email address, the sign-in and the files go only between the owner's own devices and Google. We do not receive them, sell them, share them, or use them for advertising or to train AI."],
       ["p", "The use of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements."],
       ["p", "To stop, choose Sign out in the app under Settings, Backup, or remove Softro POS at myaccount.google.com/connections. The files stay in the owner's Google Drive until the owner deletes them there."],
       ["h", "Softro POS Owner, the phone app"],
-      ["p", "Softro POS Owner shows the shop owner this summary on a phone. The owner signs in with the same Google account on Google's own screen, and the app never sees the password. It has the same limited access to Google Drive, reads only the summary, and changes nothing. The Google rules above apply to it too."],
+      ["p", "Softro POS Owner shows the shop owner this summary on a phone. The owner signs in with the same Google account on Google's own screen, and the app never sees the password. It has the same limited access to Google Drive, reads only the summary, and changes nothing. The Google rules above apply to it too. The advice in the app comes from this summary. Nothing is sent to an AI service."],
       ["p", "The app keeps the last summary and the account's email address on the phone, so the figures can be seen without internet. We do not receive them. The app has no advertising and does not track its users."],
       ["p", "The figures can be locked with the phone's fingerprint, face or screen lock. The phone does that check itself and tells the app only whether it was the owner. The app never receives a fingerprint, a face or a PIN."],
       ["p", "Choosing Sign out in the app's Settings removes the summary and the email address from the phone. Removing Softro POS at myaccount.google.com/connections stops both apps."],
