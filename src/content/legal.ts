@@ -38,7 +38,7 @@ export const legal: Legal = {
           "the names of staff, with their sales, returns, cancelled bills, discounts and cash differences",
           "the names of customers who owe money, and how much",
           "the names of suppliers, and how much the shop owes them",
-          "the state of the backups and the license",
+          "the state of the backups and the license, and the bill for the license with a link to pay it",
         ],
       ],
       ["p", "It holds no phone numbers, passwords or PINs. The forecasts and advice are worked out on the shop's own computer, without any AI service."],
