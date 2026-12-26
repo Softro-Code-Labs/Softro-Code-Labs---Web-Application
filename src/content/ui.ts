@@ -360,7 +360,7 @@ export const en = {
     processHeading: "How we work with you",
   },
 
-  legal: { updated: "Last updated {date}", date: "23 December 2026" },
+  legal: { updated: "Last updated {date}", date: "26 December 2026" },
 
   notFound: {
     heading: "We couldn't find that page.",

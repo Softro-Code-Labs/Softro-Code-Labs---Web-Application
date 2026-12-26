@@ -1630,9 +1630,17 @@
     letter-spacing: -0.03em;
     line-height: 1.25;
   }
-  .prose-doc p {
+  .prose-doc p,
+  .prose-doc ul {
     margin-top: 0.85rem;
     color: var(--muted);
+  }
+  .prose-doc ul {
+    padding-left: 1.25rem;
+    list-style: disc;
+  }
+  .prose-doc li + li {
+    margin-top: 0.35rem;
   }
 }
 
