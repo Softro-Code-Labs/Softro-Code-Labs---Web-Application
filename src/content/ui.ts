@@ -281,7 +281,7 @@ export const en = {
     sending: "Sending message",
     sentHeading: "Thanks, we've got it!",
     sentText: "We'll reply within {time}.",
-    privacyNote: "We only use your details to reply to you.",
+    privacyNote: "We use your details to reply to you and discuss your project.",
     privacyLink: "Privacy policy",
     /** The value is what arrives in the enquiry email, so it stays in English in both languages. */
     kinds: [
@@ -360,7 +360,7 @@ export const en = {
     processHeading: "How we work with you",
   },
 
-  legal: { updated: "Last updated {date}", date: "26 December 2026" },
+  legal: { updated: "Last updated {date}", date: "31 December 2026" },
 
   notFound: {
     heading: "We couldn't find that page.",

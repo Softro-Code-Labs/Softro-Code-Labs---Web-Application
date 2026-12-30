@@ -1,6 +1,6 @@
 /**
  * The privacy policy and terms, in English. The Sinhala versions are in si/legal.ts.
- * Each block is a heading ("h"), a paragraph ("p") or a list ("l"). {name} and {email} are filled in by the page.
+ * Each block is a heading ("h"), a paragraph ("p") or a list ("l"). {name}, {address}, {email} and {phone} are filled in by the page.
  * The description is what search results show for the page.
  */
 export type LegalDoc = { title: string; description: string; blocks: (["h" | "p", string] | ["l", string[]])[] };
@@ -10,15 +10,57 @@ export const legal: Legal = {
   privacy: {
     title: "Privacy policy",
     description:
-      "What {name} collects when you send an enquiry, how we use it, and how to see or delete your details. No advertising or tracking cookies.",
+      "What {name} collects, why, where and how long we keep it, and how to see, correct or delete your details. No advertising or tracking cookies.",
     blocks: [
-      ["p", "This policy explains what {name} collects through this website, how we use it, and how our Softro POS apps handle data."],
+      ["p", "This policy explains what {name} collects, how we use it, what you can ask us to do, and how our Softro POS apps handle data."],
+      ["h", "Who we are"],
+      ["p", "{name} decides how and why the details described here are used. Our address is {address}. For any question about your details, email {email} or call {phone}."],
       ["h", "What we collect"],
-      ["p", "When you send an enquiry, we receive your name, your email address or WhatsApp number, and what you tell us about your project. Our hosting provider also keeps standard technical logs, such as IP addresses, to run and protect the site."],
-      ["h", "How we use it"],
-      ["p", "We use your details only to reply to your enquiry and discuss your project. We do not sell your details or add you to a mailing list."],
+      ["p", "When you send an enquiry, we receive your name, your email address or WhatsApp number, and what you tell us about your project. You do not have to give us anything, but we cannot reply without a name and a way to reach you."],
+      ["p", "If you become a client, we also keep what the work needs, such as contact details, quotes, contracts, invoices and payments. If you apply for a job, we receive what you send us, such as your CV. Our hosting provider also keeps standard technical logs, such as IP addresses."],
+      ["h", "Why we use it"],
+      [
+        "l",
+        [
+          "Enquiries: to reply and to discuss your project, because you asked us to",
+          "Clients: to do the work we agreed on, and to keep the records that the law asks for",
+          "Job applications: to decide about the job you applied for",
+          "Technical logs: to run and protect the site, which is our legitimate interest",
+        ],
+      ],
+      ["p", "We do not sell your details or add you to a mailing list. No decision about you is made by a computer alone."],
       ["h", "Who handles it"],
-      ["p", "Enquiries pass through our email delivery service and our hosting provider, who process them on our behalf."],
+      ["p", "Each enquiry comes to us by email and is saved in our own customer system. Only our team can open it. These companies process the details on our behalf: Vercel (hosting), Neon (database), GitHub (encrypted backups), and Resend, Cloudflare and our mailbox provider (email)."],
+      ["p", "We share details with others only when you ask us to, when a payment needs it, or when the law requires it. If you write to us on WhatsApp, WhatsApp handles the message under its own privacy policy."],
+      ["h", "Where it is kept"],
+      ["p", "These companies keep the details outside Sri Lanka. Our customer system is in Singapore. Some of the companies also work in other countries, such as the United States. The details are encrypted on their way."],
+      ["h", "How long we keep it"],
+      [
+        "l",
+        [
+          "Enquiries: while we discuss your project, and after that only as long as we may need them for work together or for questions about it",
+          "Client and payment records: as long as the tax and company laws require",
+          "Job applications: until the job is decided, unless you agree that we keep yours for later",
+          "Technical logs: a short time",
+        ],
+      ],
+      ["p", "When we delete something, a copy can stay in our encrypted backups for a while, until newer backups replace them."],
+      ["h", "Your rights"],
+      ["p", "You can ask us to:"],
+      [
+        "l",
+        [
+          "show you the details we hold about you",
+          "correct or complete them",
+          "delete them",
+          "stop using them, even if you agreed before",
+        ],
+      ],
+      ["p", "Email {email}. This is free. We may ask you to show that it is really you. We answer in writing within one month. If we need more time, or cannot do what you ask, we tell you why."],
+      ["p", "If you are not happy with our answer, you can complain to the Data Protection Authority of Sri Lanka, at www.dpa.gov.lk or info@dpa.gov.lk."],
+      ["p", "Are your details in the Softro POS of a shop? Then please ask that shop. It keeps the details and decides about them, and we help the shop when it asks us."],
+      ["h", "Cookies"],
+      ["p", "This site does not use advertising or tracking cookies. If you choose light or dark, your own browser remembers it."],
       ["h", "Digital business cards"],
       ["p", "We count card views and button clicks by day, card and link source. These totals help us measure engagement. We do not store visitor identifiers in card analytics. Clicks do not confirm calls or saved contacts."],
       ["h", "Softro POS"],
@@ -50,10 +92,6 @@ export const legal: Legal = {
       ["p", "The app keeps the last summary and the account's email address on the phone, so the figures can be seen without internet. We do not receive them. The app has no advertising and does not track its users."],
       ["p", "The figures can be locked with the phone's fingerprint, face or screen lock. The phone does that check itself and tells the app only whether it was the owner. The app never receives a fingerprint, a face or a PIN."],
       ["p", "Choosing Sign out in the app's Settings removes the summary and the email address from the phone. Removing Softro POS at myaccount.google.com/connections stops both apps."],
-      ["h", "Cookies"],
-      ["p", "This site does not use advertising or tracking cookies."],
-      ["h", "Your choices"],
-      ["p", "To see, correct or delete the details we hold about you, email {email}."],
     ],
   },
   terms: {
