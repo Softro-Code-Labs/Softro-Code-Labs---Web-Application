@@ -16,7 +16,7 @@ export const site = {
    * When the site's content last changed, as year-month-day. The sitemap gives this date to search engines,
    * so they know when to read the pages again. Change it whenever you publish new wording, projects or screenshots.
    */
-  updated: "2026-11-26",
+  updated: "2026-12-31",
 };
 
 const whatsappGreeting: Record<Lang, string> = {

@@ -6,7 +6,7 @@ import { Backdrop, Page } from "./ui";
 
 export function Legal({ doc, lang }: { doc: LegalDoc; lang: Lang }) {
   const { ui } = getContent(lang);
-  const values = { name: site.legalName, email: site.email };
+  const values = { name: site.legalName, address: ui.address, email: site.email, phone: site.phoneDisplay.replaceAll(" ", "\u00a0") };
   return (
     <Page>
       <section className="hero">
